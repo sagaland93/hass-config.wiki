@@ -1,5 +1,3 @@
-# Popups
-
 ## How to
 TBD
 
