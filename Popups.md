@@ -15,7 +15,7 @@
 
 ### Media
 
-| Source | Volume |
+| Source | Controls |
 | --- | --- |
 | ![image](https://user-images.githubusercontent.com/93126880/230955816-c40e6312-90e9-490b-9681-49d21575368d.png) | ![image](https://user-images.githubusercontent.com/93126880/230955913-28cca19b-b166-46fd-a2df-592fd6cbe6be.png) |
 
