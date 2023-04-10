@@ -1,9 +1,15 @@
 ## How to
 ### Requirements
-- [media_player-popup-card.js](https://github.com/sagaland93/hass-config/blob/1b3dd2e435d772e35e884b6918d165fd1fc0699b/www/media_player-popup-card.js)
-- Scripts
-- Templates
-- Addons
+- [Mushroom](https://github.com/piitaya/lovelace-mushroom) (popup title)
+- [media_player-popup-card.js](https://github.com/sagaland93/hass-config/blob/1b3dd2e435d772e35e884b6918d165fd1fc0699b/www/media_player-popup-card.js) (media popup)
+- [media_volume template](https://github.com/sagaland93/hass-config/blob/e3ee568b8cd37288f83b04b8ab853496828276a3/templates/lovelace-homekitesq/button_card_templates.yaml#L2565-L2711) (tap_action and variables)
+- [media_volume lovelace](https://github.com/sagaland93/hass-config/blob/a69024fc004a532e9773f3d7ef9a2426fe7535b1/lovelace-homekitesq.yaml#L514-L524) (calling the popup action)
+- [icon_button template](https://github.com/sagaland93/hass-config/blob/e3ee568b8cd37288f83b04b8ab853496828276a3/templates/lovelace-homekitesq/button_card_templates.yaml#L3294-L3310) (media source/control buttons)
+- [Scripts](https://github.com/sagaland93/hass-config/blob/a1b02ac3ae1fe91baaab57ffb3682be3b069538d/scripts.yaml#L1-L70) (media source change)
+- [media_player-popup-card theme](https://github.com/sagaland93/hass-config/blob/1d744dc07202b682f3a548deea11fd35c841c0b1/themes.yaml#L543-L578) (media popup styling)
+- [mushroom theme](https://github.com/sagaland93/hass-config/blob/1d744dc07202b682f3a548deea11fd35c841c0b1/themes.yaml#L110-L113) (title styling)
+
+
 
 ## Previews
 
