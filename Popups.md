@@ -1,6 +1,9 @@
 ## How to
 ### Requirements
-
+- [media_player-popup-card.js](https://github.com/sagaland93/hass-config/blob/1b3dd2e435d772e35e884b6918d165fd1fc0699b/www/media_player-popup-card.js)
+- Scripts
+- Templates
+- Addons
 
 ## Previews
 
