@@ -1,5 +1,4 @@
-## How to
-### Requirements
+## Requirements
 - [Mushroom](https://github.com/piitaya/lovelace-mushroom) (popup title)
 - [media_player-popup-card.js](https://github.com/sagaland93/hass-config/blob/1b3dd2e435d772e35e884b6918d165fd1fc0699b/www/media_player-popup-card.js) (media popup)
 - [media_volume template](https://github.com/sagaland93/hass-config/blob/e3ee568b8cd37288f83b04b8ab853496828276a3/templates/lovelace-homekitesq/button_card_templates.yaml#L2565-L2711) (tap_action and variables)
